@@ -1,6 +1,6 @@
 # Executive Bios — v2
 
-Generate executive biographies and company profiles for briefing documents, to EDB briefing standards.
+Generate executive biographies and company profiles for briefing documents.
 
 The operative prompt is in `SKILL.md`. The shared swarm contract is in `SWARM.md`.
 
